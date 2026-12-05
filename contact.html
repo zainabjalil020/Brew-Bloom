@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact form</title>
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!--custom css-->
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <section class="contact_us">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                <div class="form-wrap">
+                    <div class="heading">
+                        <h4>Fill the form</h4>
+                    </div>
+                    <div class="arrow"> 
+                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAACUCAMAAACJORQYAAAAaVBMVEX///8AAAD6+vru7u7p6en39/fa2tr09PR6enq/v7/x8fGfn5/l5eU7OzsEBARycnKsrKyEhIRWVlbKysq4uLhAQEBnZ2eNjY2ysrJcXFzT09MxMTEPDw+UlJQXFxdQUFApKSkdHR1ISEgwBgoEAAAIvUlEQVR4nO1d2WKqMBA1LBEIW1jCLsv/f+TNBGxvqyKgFYOcp1axZpLJrCfp4bBjx44dO3bs2LFjx5agqBrguPY4XgodmykxPA4jIVGurj2eFwH7NGvQN2KD5Mrag/p7mLQ+od/oKF57XH8MMyiEpI1BQswRpokjXnDI2kP7S+CsFVJX2NLPyq0c7QpeLbtVh/aXUKlY2yC8eEcnoP3NNje6YoKSN+z6ZsYZWDnrxWN6BWxY7pZdrvYAy+Pve9tb8zDgcmX+iGAW4/qQvm5Er0HK1byo7NFnNO7bs/FHpAOB5Tb1O09F3LT7LxnPq0BKhIh29zGFe3RjS+GrjxC1p5gtrhjOTesnIWxTnWatbb4jNmfepsCqEaruWYItQjc2tsmnQqkQYhtzaJOgcDNYbz0/vYqUZ+afKDis+GcKTj5U1fVke9H6JBx5aurdD223Byvmwe0WixH3oPGQlWyvFnEf+FNjde7GW3PtQawBbtuCT/Rmh/ZDcxRIxzfdT7kFHrA20dqDWAPdh25xhWu6sdCLKxzPHc0LESF0WrDFFQ2HKSHEN7EtJ70iQyjO535IC0nwzTBITAkjfRUaKTP1VY28XyQD727b4u3gn5CbzPtI6LUX3IomkS0SgJ7hvG4Ccb50nFGDnX9jckluc2c2jxPBSoRcod22plqWqmHSU4rqPxri38DnWjtL0+thU//fnFIr8Zrx7MH9JYAXMCd6ycRy17/dgCkWXaIUD/MFLGY874Hc7pVyjSCcFPJEM9ymo2rG4y2Xu6yuyQc96VKaXEcBhsz04CPvYL2vyn1QgUZUy7LkmIdfzeSnLUOYsBuhCpjJQpY2e1TO0XRhwZpbCnKMua7P2DZrAtqk0226KhY8PNxSZ3jbe9LI/hg2D9ucyalVWPIdzm6/H0H4Jkd5PoToZao90kWUMtJp0kppWnApl2RyRorBU9OxaSplIRFZdMRWXcBE96ZJGsFt7sy8qTmV0PRu9GlpBMc8bBujuf6AChWXcW6UNIKHwjtNhHY/C+GCd7OLWCsAGCDNdNsG9O/Rp20ueCADv+BozBko2LZxoozJ81UmQ8EVmOrTe2Y+ukebqGSpRajxHCYnUMDHaRPBsgL966GBUZ/8NAiejCmyzQMcRwbbJkLM6USIu4JXYNseH9ULAA5qepfUv6PqR6jGyZGV2rMEN+8Yt4gn660Mzmyu4ODHR3Iv4MqN5azvBM2ds8dhmsrbtgsWfHqmty7mCa52YyErlDSkaaWAH5/O69PpSJICNODRIsVbwcruOKifAOsW37BukO7M60StiSOdxd0VFZjruxjHyJ1RvFsbSspDrek1smNy6/itBql6K0Um3mNWPs51vby+j4UnK2ViAYPyTq7A8IUFAenFy0dxLp/KRAuADkEwY8Dp6Ur/QRxQR2w2+8f0VyQVpvN0nTtr93cegsGBLyi8+M6poasRhnJn3m0BPoRnP2Ies0MjXm4EYr5Wow4LQz2n9wHDdb5XV4FUlL+yoG/EesLQWjEP8BicGc8Lhx2cNTSP+9Ev+eb+ppLVWk4iDp1zWwBxz30kRaMDwW3RN6ctck8uUM3WcYNhPDOpMnqfrWAyLNlCwo9dILcG/4jIOhsdqCvxDH071lzZCwIkP1ivZPEm5VYxw0JyYxV1F2HXBXtrBLhGX2APMFgNII6oFPxEHa2h7tA5RHE69au1tPsSO3qEsxyJfK63j6flivMANHElEp3w1UpOvIAvkeuKPtpje1OHqVNJQWAi3XryzD8RorbiFuP0YyusWFz8T9auH4y7gFpoxB7p71trvRUW/WgMunvdtWhhlZ1K91vkxhMK+iC3Kxr+WpEOP9AV2P5RcV7GKsLq0dKPHCrOo4T9f9khV4y2oPlwKdijIaeQ2sv50ldGr0orXE2iJnH5LV7ZND/l7V8tuiwZVlnzxONx9IDo4E8qiOHowUoGXXrk7y2ETVhxKeyXdtfMID9Ongx0fbb8OEoutotfBkeToaYdVC6ddFnRU3E0iRH8Fr51ao9WJMovEpHQ65/wooVmSQFHyme78rhT8U5Z1et7QPLXa7yFzdQnFRVXt9KE+KkZ5rcur1X94SASI8s6CeZ5cpMw7GKTB5F9jBDTdJ2sTbfgrl7VujvxePBFqDb8BUNVRW7aVLmuZW1FS9Ri0xC2o82o/9ZUQQVXg5trOjZ/qGLJDf2gM9QFJTRqlOrLqnTsrY+zKRY5D/XUxNSctfCiTumahyGOoNyv8nmswiFZ577TYe983MP8L2+B2339ybc6Y2ElRKM1Q53Sq0B4qFBEnSFKbN/6ckGN1MXPs4dNYFRpjuGAlnXUdV25Br0/ysKRpEVpH0LUZG2WZ8hUbH9Iht7+Ik1MWFCU6AKN0wXcQ1Tkf1QCCaW0r15VfOmjA0Yn4iMWoyxpvz5++2bV94FqVgbrLq+2vguq8vBNz11UqdmPSctoKkmjQtHClCReULi3hPxPrJhRBtPELB/VNnYgP4c3+s+2rFoaGq0FXcMhD4T48mdx+1sB3FPjBMyo/CjMbU14Qxs3jcmVPTmE7Cx4RuY5iHeCrmo2zvMwNKPI50ijKDLDMM+xral9cJSDbfMhP+MWLTkm8VDkMMzXR+x/g+t3KoiGRndIUJYzlERZv9oOseU42bIcOXiBHKPCN1A2ZP5FJA3BYDH0nvbbIo+eLYDz7l77KbAFuSRBzRCyouJDLleDAJVFBTr1ptzNJOHJPQoFjBmBnrtwYM7HXAYMXMnOKIZ4JXvnNOy5EOe5zldrrNNAWwfgvso+rSmTz7BqAhr6jstHT25uDcD8d/qsVBoy6FMAZRtPeHA5zjU8DV87XIojW89Dfo5Ss7VH8mKc68hzeCibABvqEp92W6QyFFGTT4lTz7D7uvLn3ZIZirJD+RHp9w/Av5hzkbH9astvUJGJStAseDaEUb887rB9QBFCjkPXTwb9vFi1h12xO/95b6vQJb24eMeOHTt27NixY8eOyfgHrExrIYvDCkwAAAAASUVORK5CYII=" alt="arrow">
+                    </div>    
+                    <form class="contact-form">
+                        <input type="text" name="name" placeholder="Your Name">
+                        <input type="email" name="email" placeholder="example@email.com" required>
+                        <textarea rows="4" name="message" placeholder="Your Message Here"></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                    <p>Been here before? <strong>Check your query</strong></p>
+                </div>
+                </div>
+                <div class="col-6">
+                    <div class="content-wrap">
+                        <div class="icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5C3A21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-headphones">
+                           <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                         <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                         </svg>
+                         </div>
+                         <h2>We'd love to hear from you</h2>
+                         <p>Drop us a message about menu items, private events, or feedback—our team will get back to you over a fresh cup of coffee</p>
+                    </div>
+                </div>
+            </div>
+                <div class="map-wrap">
+          <div class="map-info">
+            <h3>Visit Brew & Bloom</h3>
+            <p>Find us for fresh coffee, blooms, and good vibes.</p>
+          </div>
+
+          <
+
+<div class="map-frame">
+    <iframe
+        src="https://www.google.com/maps?q=Brew%20%26%20Bloom,%20Canal%20Road,%20Faisalabad,%20Pakistan&output=embed"
+        width="100%"
+        height="450"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
